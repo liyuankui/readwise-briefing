@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readwise 情报简报 · 2026-12-01</title>
+<style>
+:root { --bg:#faf9f7; --surface:#ffffff; --surface2:#f5f4f0; --border:#e8e5df; --text:#1a1a1a; --text2:#4a4a4a; --text3:#888880; --accent:#2d5a4a; --accent2:#6366f1; --accent3:#059669; --accent4:#d97706; }
+html.dark { --bg:#0f1117; --surface:#1a1d27; --surface2:#242736; --border:#2e3247; --text:#e2e8f0; --text2:#94a3b8; --text3:#64748b; --accent:#6c8ef5; --accent2:#a78bfa; --accent3:#34d399; --accent4:#f59e0b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"LXGW WenKai","霞鹜文楷","STKaiti","KaiTi","楷体",-apple-system,BlinkMacSystemFont,serif; background:var(--bg); color:var(--text); line-height:1.75; font-size:16px; }
+.container { max-width:960px; margin:0 auto; padding:32px 24px 64px; }
+header { text-align:center; padding:28px 0 20px; border-bottom:1px solid var(--border); margin-bottom:24px; position:relative; }
+h1 { font-size:1.7em; color:var(--accent); margin-bottom:6px; }
+.date { color:var(--text3); font-size:.92em; }
+#theme-toggle { position:absolute; right:0; top:8px; border:1px solid var(--border); background:var(--surface); border-radius:8px; padding:4px 10px; cursor:pointer; font-size:1.05em; color:var(--text); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-bottom:28px; }
+.stat { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 10px; text-align:center; }
+.stat .num { font-size:1.6em; font-weight:700; color:var(--accent); }
+.stat .lbl { font-size:.82em; color:var(--text3); }
+h2 { font-size:1.25em; color:var(--accent); margin:34px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--border); }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:16px; }
+.card h3 { font-size:1.05em; margin-bottom:8px; }
+.meta { font-size:.82em; color:var(--text3); margin-bottom:8px; }
+.badge { display:inline-block; font-size:.78em; border-radius:6px; padding:1px 8px; margin-left:6px; vertical-align:2px; }
+.b-ok { background:rgba(5,150,105,.14); color:var(--accent3); }
+.b-warn { background:rgba(217,119,6,.16); color:var(--accent4); }
+.quote { color:var(--text2); font-size:.95em; margin:6px 0; }
+a { color:var(--accent2); text-decoration:none; word-break:break-all; }
+a:hover { text-decoration:underline; }
+.why { border-left:3px solid var(--accent2); padding:6px 12px; margin-top:10px; background:var(--surface2); border-radius:0 8px 8px 0; font-size:.93em; color:var(--text2); }
+.why::before { content:"🎯 为何相关："; color:var(--accent2); font-weight:600; }
+footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--border); font-size:.82em; color:var(--text3); text-align:center; }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <button id="theme-toggle">🌙</button>
+  <h1>📡 Readwise 情报简报</h1>
+  <div class="date">2026-12-01（星期二）· 独立信号 7 条 · 1 篇回源（Partial）+ 1 项 repo 验证</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num">7</div><div class="lbl">独立信号</div></div>
+  <div class="stat"><div class="num">2</div><div class="lbl">验证（文+repo）</div></div>
+  <div class="stat"><div class="num">55</div><div class="lbl">管道累计运行</div></div>
+</div>
+
+<h2>⭐×3 今日信号</h2>
+<div class="card">
+  <h3>Coding Is Solved—Now What Do We Do?<span class="badge b-warn">⚠️ Partial · 付费墙</span></h3>
+  <div class="meta">11-30 · Lenny's Podcast × Simon Willison（27 年工程经验）</div>
+  <p class="quote">核心命题即标题：<b>编程本身已被 AI 解决，工程师角色需重新定义</b>——他认为过去一年岗位变化「比整个职业生涯加起来还大」。话题清单（付费墙外可见）：<b>"AI mania"</b> 定义为 "when you get carried away building things that you don't even need"；他现在认为 <b>prompt injection "may be solved"</b>（此前认为不可能——重大立场反转）；<b>每个工程师需要一个 "marketing co-founder"</b>；AI 已攻克游戏开发（一句话 prompt 出第一款游戏）；"Deep blue"：工程师与数学家的存在性焦虑。情绪基调引 Greg LeMond："It never gets easier. You just get faster."</p>
+  <div class="why">① 「Coding is solved + 角色重定义」是价值重估主线（labnotes MVP 消失论 / 手指打代码不再是可售价值）的最权威声部——Willison 是最早认真追踪 LLM 工程实践的独立声音，他的措辞从「tool」走到「solved」本身就是信号。② prompt injection 立场反转若属实（细节在墙内）会改变 agent 安全课的评估前提——值得付费读或等摘要。③ "marketing co-founder for every engineer" 给讲师团 L4 职业叙事添了第三信源（前两个：判断力密度、juniors 论）。④ 采信注记：全部为话题级元数据，论证细节待解锁。<a href="https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do">原文</a></div>
+</div>
+<div class="card">
+  <h3>personal-benchmark：用真实工作构建个人基准<span class="badge b-ok">✅ Repo 验证</span></h3>
+  <div class="meta">11-30 · @Xudong07452910 推文 + gh 实测</div>
+  <p class="quote">推文（节选）：「前两天刚说<b>『别光谈 Bench，自己动手造题』</b>，今天看到一个适合实践的小项目：personal-benchmark——提供一套<b>用真实工作构建个人 Benchmark</b> 的方法，以法律工作为例，让 Claude 或 Codex……」。Repo 实测：<b>zenzen-sol/personal-benchmark</b>，★32、2026-11-28 创建、当日仍在更新、<b>无 license</b>（采用前需注意）。</p>
+  <div class="why">① 与 swe-eval 主线「自己动手造题」的判断同日互证——通用 bench 失真（HNDL/污染）的解法就是个人基准，这个 repo 把方法论模板化了，可直接评估给内部 eval 管道当参考实现。② 「以法律工作为例」印证了「非程序员用真实工作流造题」的可复制性——讲师团 L2 课程可以拿它当第一个非代码场景案例。③ 三天 ★32 说明需求真实存在；无 license 是唯一采用障碍。<a href="https://github.com/zenzen-sol/personal-benchmark">Repo</a></div>
+</div>
+
+<h2>📎 附录</h2>
+<div class="card">
+  <p class="quote">• 🧠 <b>Top AI Papers of the Week</b>（@dair_ai ⭐×2 ⚠️ t.co 未展开）。• 🧠 <b>Addictive Stories 的心理学</b>（@tuanle ⭐×2 ⚠️ t.co 未展开——写作线素材）。• 🧠 <b>微信小游戏变现七步</b>（@benshandebiao ⭐×2 ⚠️ 未展开：注册/公司/备案/版号/成本）——与 @threeaus 制作工作流凑成「小游戏副业」双拼。<br>• 生活类阅读 ×1（私人议题，不入公开简报）。<br>• HN RSS（剔除）。本日剔除政治敏感推文 1 条。</p>
+</div>
+
+<footer>
+  数据源：Readwise 双源 · 深度纪律 v2 + 隐私纪律 v2 · 04:00 无人值守 · 零重复 · 脱敏门控通过<br>
+  昨日：<a href="readwise-briefing-20261130.html">周一版（周度回顾六主线）</a>
+</footer>
+</div>
+<script>
+const btn = document.getElementById('theme-toggle');
+btn.addEventListener('click', () => {
+  document.documentElement.classList.toggle('dark');
+  btn.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+  localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+});
+if (localStorage.getItem('theme') === 'dark') {
+  document.documentElement.classList.add('dark');
+  btn.textContent = '☀️';
+}
+</script>
+</body>
+</html>
