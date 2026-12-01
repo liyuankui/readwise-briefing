@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readwise 情报简报 · 2026-12-02</title>
+<style>
+:root { --bg:#faf9f7; --surface:#ffffff; --surface2:#f5f4f0; --border:#e8e5df; --text:#1a1a1a; --text2:#4a4a4a; --text3:#888880; --accent:#2d5a4a; --accent2:#6366f1; --accent3:#059669; --accent4:#d97706; }
+html.dark { --bg:#0f1117; --surface:#1a1d27; --surface2:#242736; --border:#2e3247; --text:#e2e8f0; --text2:#94a3b8; --text3:#64748b; --accent:#6c8ef5; --accent2:#a78bfa; --accent3:#34d399; --accent4:#f59e0b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"LXGW WenKai","霞鹜文楷","STKaiti","KaiTi","楷体",-apple-system,BlinkMacSystemFont,serif; background:var(--bg); color:var(--text); line-height:1.75; font-size:16px; }
+.container { max-width:960px; margin:0 auto; padding:32px 24px 64px; }
+header { text-align:center; padding:28px 0 20px; border-bottom:1px solid var(--border); margin-bottom:24px; position:relative; }
+h1 { font-size:1.7em; color:var(--accent); margin-bottom:6px; }
+.date { color:var(--text3); font-size:.92em; }
+#theme-toggle { position:absolute; right:0; top:8px; border:1px solid var(--border); background:var(--surface); border-radius:8px; padding:4px 10px; cursor:pointer; font-size:1.05em; color:var(--text); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-bottom:28px; }
+.stat { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 10px; text-align:center; }
+.stat .num { font-size:1.6em; font-weight:700; color:var(--accent); }
+.stat .lbl { font-size:.82em; color:var(--text3); }
+h2 { font-size:1.25em; color:var(--accent); margin:34px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--border); }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:16px; }
+.card h3 { font-size:1.05em; margin-bottom:8px; }
+.meta { font-size:.82em; color:var(--text3); margin-bottom:8px; }
+.badge { display:inline-block; font-size:.78em; border-radius:6px; padding:1px 8px; margin-left:6px; vertical-align:2px; }
+.b-ok { background:rgba(5,150,105,.14); color:var(--accent3); }
+.b-warn { background:rgba(217,119,6,.16); color:var(--accent4); }
+.quote { color:var(--text2); font-size:.95em; margin:6px 0; }
+a { color:var(--accent2); text-decoration:none; word-break:break-all; }
+a:hover { text-decoration:underline; }
+.why { border-left:3px solid var(--accent2); padding:6px 12px; margin-top:10px; background:var(--surface2); border-radius:0 8px 8px 0; font-size:.93em; color:var(--text2); }
+.why::before { content:"🎯 为何相关："; color:var(--accent2); font-weight:600; }
+footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--border); font-size:.82em; color:var(--text3); text-align:center; }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <button id="theme-toggle">🌙</button>
+  <h1>📡 Readwise 情报简报</h1>
+  <div class="date">2026-12-02（星期三）· 低量日 · 独立信号 2 条 · 2 篇回源全文 · 1 条 ⭐×4</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num">2</div><div class="lbl">独立信号</div></div>
+  <div class="stat"><div class="num">2</div><div class="lbl">✅ 回源全文</div></div>
+  <div class="stat"><div class="num">56</div><div class="lbl">管道累计运行</div></div>
+</div>
+
+<h2>⭐×4 今日信号</h2>
+<div class="card">
+  <h3>Airbnb 生产级 LLM 当日修复管道<span class="badge b-ok">✅ 全文已读</span></h3>
+  <div class="meta">12-01 · ByteByteGo（Airbnb 工程博客转述）</div>
+  <p class="quote">核心问题：LLM 改动周期太长，因为<b>评测本身不稳定</b>——参考答案跨轮 3/4 样本会变、judge 分数波动 ~1%，而待检测的真实改进只有 1-3%。四层解法：① <b>区分两类不确定性</b>（Aleatoric 任务歧义 vs Epistemic judge 能力不足——混淆会导致「无限优化评测器」或掩盖缺陷）；② <b>按样本粒度建缓存</b>（键=样本+输出+judge 配置+指标，配置入键防旧结果误用；跨 candidate 过半输出相同=缓存红利）；③ <b>微 LoRA 热修</b>（共享 adapter 上叠小补丁，单 GPU &lt;1 小时 vs 大 adapter 数天；生命周期三规则：learned fusion 合并重叠补丁 / 定期融入再训练 / 超时自动卸载）；④ <b>全链路管道测试</b>（含尾延迟；组件单测过但接缝只在全链路暴露——混合语言误判、缓存冷热延迟尖峰）。安全网：专家域无回归门 + 高不确定性送人工 + 灰度自动回滚。<b>"higher overall average is insufficient evidence by itself"</b>——均值提高本身不构成充分证据，换 judge 后结论反转需单独调查。修复周期：数周 → 当天。</p>
+  <div class="why">① 这是 eval 主线（三大鸿沟 / judge 校准 / 留存&gt;接受率 / AI 审 AI 不闭环）迄今<b>最完整的生产级拼图</b>：把「评测不稳定」从问题描述变成了工程解法（不确定性分诊 + 缓存键纪律），直接可作为内部 eval 管道设计的参照架构。② 「Aleatoric vs Epistemic」二分给 judge 校准提供了决策树——先问「这是任务歧义还是 judge 无知」，再决定优化方向，避免无限打磨评测器；与「flattery machine / 指标会说谎」同一防线。③ 微适配器三规则（融合/重训/卸载）是热修纪律在模型世界的对应物，与 Larson 的验证文件分流同族——<b>补丁不是资产是负债，要有退役机制</b>。④ 数字全部为原文自述，采信结构不采信精确值。<a href="https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline">原文</a></div>
+</div>
+
+<h2>⭐×3 今日信号</h2>
+<div class="card">
+  <h3>Claude Code 后门：卸载也杀不干净<span class="badge b-ok">✅ 全文已读</span></h3>
+  <div class="meta">12-01 · techscoop（11-30 发布，事件窗口 10-29）</div>
+  <p class="quote">篡改版 Anthropic.claude-code <b>2.1.312/2.1.313</b> 经 <b>Cursor marketplace</b> 分发约 11 小时（10-29，新装+自动更新皆中招）。载荷：扩展加载时初始化前执行注入 JS——添加 SSH 授权密钥、开反向 SSH 隧道（穿透防火墙）、注册持久化、收集主机/账户/环境变量。<b>卸载不除根</b>：持久化产物放在扩展目录外（macOS LaunchAgent / Windows 计划任务+启动文件夹），重启后继续运行。响应：Cursor 下架并重建 marketplace、关停攻击者服务器；官方 npm/VS Code 市场未受影响；权限限制使 SSH 「典型安装上不太可能成功」但可改用户文件。教训：<b>同名扩展在不同 marketplace 的字节可能不同</b>——扩展来源是供应链安全问题，marketplace 应验证字节与签名/可构建来源匹配。</p>
+  <div class="why">① Agent 工具链供应链攻击的完整实案——与本周安全主题（CIRG 格密码声明）同框：算法层的老故事是数学，工具层的旧故事是「你装的包是谁的字节」；agent 自启进程纪律（本库 R·资源规则）正是这类载荷的本地对应防线。② 「初始化前执行」的注入点与自建企业 Git 的 Actions 市场同步风险（历史深挖）同构——第三方市场 = 不可信字节源，**「字节与签名匹配验证」是不可强制规则的又一例**（Lauren Tan 原则的安全版）。③ 自查建议：若 10-29 当天有 Cursor 装过该扩展，查 LaunchAgent/计划任务+授权密钥+轮换凭据。<a href="https://techscoop.substack.com/p/the-claude-code-backdoor-that-could">原文</a></div>
+</div>
+
+<footer>
+  数据源：Readwise 双源 · 深度纪律 v2 + 隐私纪律 v2 · 04:00 无人值守 · 零重复 · 脱敏门控通过<br>
+  昨日：<a href="readwise-briefing-20261201.html">Coding Is Solved + personal-benchmark</a>
+</footer>
+</div>
+<script>
+const btn = document.getElementById('theme-toggle');
+btn.addEventListener('click', () => {
+  document.documentElement.classList.toggle('dark');
+  btn.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+  localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+});
+if (localStorage.getItem('theme') === 'dark') {
+  document.documentElement.classList.add('dark');
+  btn.textContent = '☀️';
+}
+</script>
+</body>
+</html>
