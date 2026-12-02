@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readwise 情报简报 · 2026-12-03</title>
+<style>
+:root { --bg:#faf9f7; --surface:#ffffff; --surface2:#f5f4f0; --border:#e8e5df; --text:#1a1a1a; --text2:#4a4a4a; --text3:#888880; --accent:#2d5a4a; --accent2:#6366f1; --accent3:#059669; --accent4:#d97706; }
+html.dark { --bg:#0f1117; --surface:#1a1d27; --surface2:#242736; --border:#2e3247; --text:#e2e8f0; --text2:#94a3b8; --text3:#64748b; --accent:#6c8ef5; --accent2:#a78bfa; --accent3:#34d399; --accent4:#f59e0b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"LXGW WenKai","霞鹜文楷","STKaiti","KaiTi","楷体",-apple-system,BlinkMacSystemFont,serif; background:var(--bg); color:var(--text); line-height:1.75; font-size:16px; }
+.container { max-width:960px; margin:0 auto; padding:32px 24px 64px; }
+header { text-align:center; padding:28px 0 20px; border-bottom:1px solid var(--border); margin-bottom:24px; position:relative; }
+h1 { font-size:1.7em; color:var(--accent); margin-bottom:6px; }
+.date { color:var(--text3); font-size:.92em; }
+#theme-toggle { position:absolute; right:0; top:8px; border:1px solid var(--border); background:var(--surface); border-radius:8px; padding:4px 10px; cursor:pointer; font-size:1.05em; color:var(--text); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-bottom:28px; }
+.stat { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 10px; text-align:center; }
+.stat .num { font-size:1.6em; font-weight:700; color:var(--accent); }
+.stat .lbl { font-size:.82em; color:var(--text3); }
+h2 { font-size:1.25em; color:var(--accent); margin:34px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--border); }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:16px; }
+.card h3 { font-size:1.05em; margin-bottom:8px; }
+.meta { font-size:.82em; color:var(--text3); margin-bottom:8px; }
+.badge { display:inline-block; font-size:.78em; border-radius:6px; padding:1px 8px; margin-left:6px; vertical-align:2px; }
+.b-ok { background:rgba(5,150,105,.14); color:var(--accent3); }
+.b-warn { background:rgba(217,119,6,.16); color:var(--accent4); }
+.quote { color:var(--text2); font-size:.95em; margin:6px 0; }
+a { color:var(--accent2); text-decoration:none; word-break:break-all; }
+a:hover { text-decoration:underline; }
+.why { border-left:3px solid var(--accent2); padding:6px 12px; margin-top:10px; background:var(--surface2); border-radius:0 8px 8px 0; font-size:.93em; color:var(--text2); }
+.why::before { content:"🎯 为何相关："; color:var(--accent2); font-weight:600; }
+footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--border); font-size:.82em; color:var(--text3); text-align:center; }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <button id="theme-toggle">🌙</button>
+  <h1>📡 Readwise 情报简报</h1>
+  <div class="date">2026-12-03（星期四）· 独立信号 5 条 · 2 篇全文 · 1 条 ⭐×4</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num">5</div><div class="lbl">独立信号</div></div>
+  <div class="stat"><div class="num">2</div><div class="lbl">✅ 回源全文</div></div>
+  <div class="stat"><div class="num">57</div><div class="lbl">管道累计运行</div></div>
+</div>
+
+<h2>⭐×4 今日信号</h2>
+<div class="card">
+  <h3>Pinterest：LLM 教师蒸馏搜索相关性（20 语言）<span class="badge b-ok">✅ 全文已读 · arXiv 已核</span></h3>
+  <div class="meta">12-02 · ByteByteGo（转述 Pinterest 工程博客 + arXiv:2410.17152）</div>
+  <p class="quote">搜索需要显式<b>相关性信号</b>，与参与度预测互补且独立——按（查询，Pin）对打 5 档分（L1 无关→L5 高相关）。逐对跑 LLM 太贵 → <b>教师-学生蒸馏</b>：教师为 Llama-3-8B 交叉编码器（查询+组装 Pin 文本联合处理，MLP 头出 5 档分；QLoRA+混合精度+梯度检查点压成本），离线跑日志数据产出 <b>~3000 万条软标注</b>；学生为轻量前馈网络，在线给候选打分。教师输入五路：Pin 标题/描述、链接网页文本、<b>BLIP 合成图像描述</b>、画板标题、历史高参与查询 token。学生特征三组：查询侧（兴趣/购物意图/SearchSAGE 查询嵌入）、Pin 侧（PinSAGE/视觉/SearchSAGE 嵌入）、关系侧（文本匹配分、多字段 BM25、历史参与率）。效果：5 档准确率 SearchSAGE 基线 50.3% → Llama-3-8B <b>60.2%</b>；学生用 30M 教师标注 54.8% vs 30 万人工标注 48.4%——<b>蒸馏标签在工业规模上打赢人工标注</b>；线上 A/B nDCG@20 <b>+2.18%</b>，搜索达成率 +0.7%（美）/ +2.0%（非美），多语言教师直接覆盖 ~20 语言。软标签跨 5 档把教师的<b>不确定性</b>传给了学生。</p>
+  <div class="why">① 这是商品搜索主线迄今最完整的<b>生产级相关性架构</b>：「相关性 ≠ 参与度」的信号分离 + 教师离线/学生在线的算力分层，直接可对照电商搜索场景做内部提案——20 语言覆盖靠多语言教师一次性解决，非英语市场 +2.0% 达成率是零售出海的直接论据。② 「30M 蒸馏标签 &gt; 300K 人工标签」是标注经济学的重要结论——先小规模人工标注训练教师，再让教师规模化产标签，与 eval 主线「judge 校准」同一骨架（教师=judge，软标签=不确定性传递）。③ BLIP 合成图像描述入教师输入，是「多模态信号缺失时用合成文本补位」的可迁移手法（商品图→文本→交叉编码器）。④ 数字均原文/arXiv 自述，已核到 arXiv 摘要页标题一致。<a href="https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search">原文</a> · <a href="https://arxiv.org/abs/2410.17152">arXiv:2410.17152</a></div>
+</div>
+
+<h2>⭐×3 今日信号</h2>
+<div class="card">
+  <h3>DeepSeek 开源生产级昇腾推理代码<span class="badge b-ok">✅ 已读 + 成本建模</span></h3>
+  <div class="meta">12-02 · 机器之心（昨日存入 Reader，当日已做解读+成本对比）</div>
+  <p class="quote">DeepSeek 开源其<b>生产级昇腾（Ascend）推理代码</b>：对 FlashAttention 算子做了昇腾原生重写（硬件特性适配）、双缓冲流水优化、通信-计算重叠。意义：此前国产算力跑推理多为「能跑」demo，这次是<b>在生产流量上验证过的栈</b>——叙事从兼容性换到性能调优。配套解读中的成本模型（本地建模）：对比同级英伟达节点，950DT 基准价约 <b>41 天</b>回本 vs 现货价 <b>98 天</b>——<b>HBM 现货溢价是经济性的真正杀手</b>，芯片名义价差会被内存现货价吃掉大半；结论对「国产算力换挡」叙事是温和利好，但依赖显存供给正常化。</p>
+  <div class="why">① 算力/国产芯片主线的标志性事件：第一次有头部模型厂把<b>生产级</b>（非适配 demo）昇腾推理栈开源，降低其他厂跟进的工程门槛——「换挡提速」的定性成立。② 成本模型的真正变量不在芯片而在 <b>HBM 供给</b>：建仓视角下，关注显存现货价格比关注发布会更有信息量。③ 生产级开源栈 = 供应链多元化的技术前提，与本周安全语境（算法后门/供应链字节）互为镜像：一边是威胁，一边是替代路径。<a href="https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg">原文</a></div>
+</div>
+
+<h2>📎 附录</h2>
+<div class="card">
+  <p class="quote">• 💼 <b>土耳其小游戏团队内购月流水 553 万刀（近 4000 万人民币）</b>（@tuturetom ⭐×2）——转发者给出微信小游戏魔改三步：玩法照搬 / 每关留广告位 / 卖道具改看广告。与 12-01「小游戏变现七步 + threeaus 工作流」凑成<b>三拼</b>，副业线索的第三块拼图（数字为推文自述，未回源）。• 🧠 <b>JA Westenberg：五年后回头看，友谊/健身/事业散架不是失败，是忽视了复利物理</b>（⭐×1 第三方泛论，可放行）。• <b>Pascio 推文</b>（⚠️ t.co 未展开）。<br>• HN RSS（剔除）。</p>
+</div>
+
+<footer>
+  数据源：Readwise 双源 · 深度纪律 v2 + 隐私纪律 v2 · 04:00 无人值守 · 零重复 · 脱敏门控通过<br>
+  昨日：<a href="readwise-briefing-20261202.html">Airbnb 修复管道 + Claude Code 后门</a>
+</footer>
+</div>
+<script>
+const btn = document.getElementById('theme-toggle');
+btn.addEventListener('click', () => {
+  document.documentElement.classList.toggle('dark');
+  btn.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+  localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+});
+if (localStorage.getItem('theme') === 'dark') {
+  document.documentElement.classList.add('dark');
+  btn.textContent = '☀️';
+}
+</script>
+</body>
+</html>
