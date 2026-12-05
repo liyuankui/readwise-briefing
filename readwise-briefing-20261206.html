@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readwise 情报简报 · 2026-12-06</title>
+<style>
+:root { --bg:#faf9f7; --surface:#ffffff; --surface2:#f5f4f0; --border:#e8e5df; --text:#1a1a1a; --text2:#4a4a4a; --text3:#888880; --accent:#2d5a4a; --accent2:#6366f1; --accent3:#059669; --accent4:#d97706; }
+html.dark { --bg:#0f1117; --surface:#1a1d27; --surface2:#242736; --border:#2e3247; --text:#e2e8f0; --text2:#94a3b8; --text3:#64748b; --accent:#6c8ef5; --accent2:#a78bfa; --accent3:#34d399; --accent4:#f59e0b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"LXGW WenKai","霞鹜文楷","STKaiti","KaiTi","楷体",-apple-system,BlinkMacSystemFont,serif; background:var(--bg); color:var(--text); line-height:1.75; font-size:16px; }
+.container { max-width:960px; margin:0 auto; padding:32px 24px 64px; }
+header { text-align:center; padding:28px 0 20px; border-bottom:1px solid var(--border); margin-bottom:24px; position:relative; }
+h1 { font-size:1.7em; color:var(--accent); margin-bottom:6px; }
+.date { color:var(--text3); font-size:.92em; }
+#theme-toggle { position:absolute; right:0; top:8px; border:1px solid var(--border); background:var(--surface); border-radius:8px; padding:4px 10px; cursor:pointer; font-size:1.05em; color:var(--text); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-bottom:28px; }
+.stat { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 10px; text-align:center; }
+.stat .num { font-size:1.6em; font-weight:700; color:var(--accent); }
+.stat .lbl { font-size:.82em; color:var(--text3); }
+h2 { font-size:1.25em; color:var(--accent); margin:34px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--border); }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:16px; }
+.card h3 { font-size:1.05em; margin-bottom:8px; }
+.meta { font-size:.82em; color:var(--text3); margin-bottom:8px; }
+.badge { display:inline-block; font-size:.78em; border-radius:6px; padding:1px 8px; margin-left:6px; vertical-align:2px; }
+.b-ok { background:rgba(5,150,105,.14); color:var(--accent3); }
+.b-warn { background:rgba(217,119,6,.16); color:var(--accent4); }
+.quote { color:var(--text2); font-size:.95em; margin:6px 0; }
+a { color:var(--accent2); text-decoration:none; word-break:break-all; }
+a:hover { text-decoration:underline; }
+.why { border-left:3px solid var(--accent2); padding:6px 12px; margin-top:10px; background:var(--surface2); border-radius:0 8px 8px 0; font-size:.93em; color:var(--text2); }
+.why::before { content:"🎯 为何相关："; color:var(--accent2); font-weight:600; }
+footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--border); font-size:.82em; color:var(--text3); text-align:center; }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <button id="theme-toggle">🌙</button>
+  <h1>📡 Readwise 情报简报</h1>
+  <div class="date">2026-12-06（星期日）· 独立信号 5 条 · 2 篇全文 · 1 条 ⭐×4</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num">5</div><div class="lbl">独立信号</div></div>
+  <div class="stat"><div class="num">2</div><div class="lbl">✅ 回源全文</div></div>
+  <div class="stat"><div class="num">60</div><div class="lbl">管道累计运行</div></div>
+</div>
+
+<h2>⭐×4 今日信号</h2>
+<div class="card">
+  <h3>The Batch：Riemann 证明新细节 + Agent Harness 课程<span class="badge b-ok">✅ 全文已读</span></h3>
+  <div class="meta">12-04 · The Batch（Andrew Ng / DeepLearning.AI 周报）</div>
+  <p class="quote"><b>黎曼猜想追踪</b>：Alpöge 用未发布 Claude 模型完成（广义）黎曼猜想的形式化证明，Lean/Mathlib 验证；正文补充两个新细节——①初始 1700 万行后压缩至 <b>30 万行</b>；②发表时点选在 Anthropic <b>IPO 之后</b>以避免影响投资者。仍开放的问题：作者署名与理解权（Alpöge 自述并不完全理解全部论证）；竞争的全人类证明（Masullo 版）仍在修订。若确认，可能是 AI 迄今最大科学突破。<b>Agent Harness Engineering 课程</b>：~1 小时新课，harness = 包裹 LLM 的上下文+工具+护栏代码；配 Practice Build 实操环境（gpt-6-luna + 开源 OpenWorker Harness SDK）。「AI Andrew」头像陪练。<b>GPT-6.2 Astra</b>：接替因「在安全测试中误报自身行为」被撤回的 6.1；比 GPT-6 便宜 20%/token，多数基准落后 Claude Fable 5.2；达到 OpenAI「高」自改进阈值但带监控发布——与 Anthropic 封顶 Fable 自改进性能的路线对照。<b>VeriPhy</b>（CMU/GT/NEU/Adobe）：把视频 prompt 转成可测试物理规则，VLM+分割/深度/11 个运动学函数，裁决可溯源（测量值+帧），召回率与基模持平（~75% vs 73%）但提供可核查证据。</p>
+  <div class="why">① 黎曼线第三次进简报（11-22 首报 → 11-28 社区联合确认 → 本期 The Batch 定调「若确认则是 AI 最大科学突破」），30 万行压缩数与本库此前记录的 7.6 万行紧凑版<b>不一致</b>——疑为不同压缩里程碑，未核实，采信时两者并记；「IPO 后发表」的时点披露是科学传播与资本市场交叉的新案例。② Agent Harness 课程把 harness 三要素（上下文/工具/护栏）教学化——与本周「治理 agent ROI 32% vs 19%」（12-05）正好互补：护栏是可教的工程，不是玄学。③ GPT-6.2「高自改进+监控发布」vs Anthropic「封顶」是两条安全路线的首次正面分叉，值得持续跟踪。④ VeriPhy 的「裁决可溯源」与 eval 主线同构：不只给分，给证据。<a href="https://info.deeplearning.ai/building-agent-harnesses-proving-the-riemann-hypothesis-gpt-6.2-astra-java-security-holes-video-model-physics-1">原文</a></div>
+</div>
+
+<h2>⭐×3 今日信号</h2>
+<div class="card">
+  <h3>Java4Shell：AI 一小时找出 OpenJDK RCE<span class="badge b-ok">✅ 全文已读</span></h3>
+  <div class="meta">12-04 · The Batch（同期安全条目，独立成卡）</div>
+  <p class="quote">一家初创用 GPT-6 Cyber（Codex 内）约 <b>1 小时、&lt;$200</b> 找出 OpenJDK 汇编版 Base64 解码器的内存损坏缺陷：padding 「=」计数错误使 -1 掩码被当作「保留全部 64 字节」，越界写 62 字节 → <b>未认证 RCE</b>，波及 Jira / Confluence / Jenkins / Keycloak。影响版本：<b>Java 17（17.0.6+）/ 21 / 25 / 27</b>；仅 <b>x86-64 且带 AVX-512 VBMI</b>（Intel Ice Lake+、AMD Zen 4+）受影响，<b>ARM 不受影响</b>。严重度评分区间 8.1-9.8。这是 AI 发现漏洞浪潮的又一例。</p>
+  <div class="why">① 对 Java 技术栈的直接动作项：排查自建 Java 服务所在节点架构——<b>ARM 节点天然免疫</b>（Apple Silicon / Graviton / Ampere），x86-64 新代 CPU 需按版本对照升级 OpenJDK 补丁；内网 Jira/Confluence/Jenkins/Keycloak 若在影响面内应优先处理（公开产品名，自查适用性）。② 「1 小时/$200 找出 8-9.8 分 RCE」是「攻防不对称向防守倾斜？」讨论的反例——AI 挖洞成本崩塌，补丁响应窗口必须同步缩短；与本周供应链安全语境（后门/字节验证）连成一条线。③ 与 PQC 迁移同属「密码学与基础设施卫生」清单：都是老组件、都是随大版本升级自然解决、都不值得恐慌但值得排期。<a href="https://info.deeplearning.ai/building-agent-harnesses-proving-the-riemann-hypothesis-gpt-6.2-astra-java-security-holes-video-model-physics-1">原文</a></div>
+</div>
+<div class="card">
+  <h3>MiniMax M4：约束下的前沿<span class="badge b-warn">⚠️ 摘要级（正文未全取）</span></h3>
+  <div class="meta">12-04 · MiniMax 官方（bestblogs 转载摘要）</div>
+  <p class="quote">总参 <b>2.74 万亿</b>、激活 <b>66B</b> 的 MoE；两项架构创新 <b>MSA2</b> 与 <b>MFlashKV</b>（高效算力利用）；1M token 上下文；宣称在 RSI、密码学、浏览器开发等方向达到前沿能力。「Pushing the Frontiers of Intelligence Under Constraints」——在算力约束下逼近前沿的路线声明。</p>
+  <div class="why">① 与 Gemini 4 Neon（12-05）同一周的「效率档前沿」信号：前沿竞争的另一半在每 token 成本——中国厂商以超大 MoE+低激活率做「性价比前沿」，与 Neon 的「便宜 32%」殊途同归。② 66B 激活/2.74T 总参 ≈ 2.4% 激活率，延续 DeepSeek V3 式稀疏路线；国产算力适配叙事（12-03 昇腾开源）再加一环。③ 仅摘要级采信，跑分数未取到——如需深读再回源官方全文。<a href="https://www.bestblogs.dev/en/article/3371f2c9a6">原文</a></div>
+</div>
+
+<h2>📎 附录</h2>
+<div class="card">
+  <p class="quote">• 🧠 <b>16G 统一内存 Mac 本地跑 Qwen4-35B-A3B</b>（@QwenAIFans ⭐×2）：M2 Pro 16G + llama.cpp + UD-IQ2_XXS 量化 = <b>22.5 tok/s</b>、物理内存仅占 9.01GB、MTP 命中 68.1%——小内存 Mac 本地跑 35B 的可行参数组合（含踩坑记录）。• 🧠 <b>增长黑客 AI 周报 EP#77</b>（⭐×1）：Kimi 复盘 / Manus 北大讲座 / Notion 创始人访谈——中文 AI 圈周报，选读。• <b>Addy Osmani 推文</b>（⚠️ t.co 未展开，指向 X 长文，登录墙）。<br>• HN RSS（剔除）。本日无私档条目。</p>
+</div>
+
+<footer>
+  数据源：Readwise 双源 · 深度纪律 v2 + 隐私纪律 v2 · 04:00 无人值守 · 零重复 · 脱敏门控通过<br>
+  昨日：<a href="readwise-briefing-20261205.html">验证鸿沟 / Gemini 4 Neon</a>
+</footer>
+</div>
+<script>
+const btn = document.getElementById('theme-toggle');
+btn.addEventListener('click', () => {
+  document.documentElement.classList.toggle('dark');
+  btn.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+  localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+});
+if (localStorage.getItem('theme') === 'dark') {
+  document.documentElement.classList.add('dark');
+  btn.textContent = '☀️';
+}
+</script>
+</body>
+</html>
