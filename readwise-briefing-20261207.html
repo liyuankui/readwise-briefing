@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readwise 情报简报 · 2026-12-07</title>
+<style>
+:root { --bg:#faf9f7; --surface:#ffffff; --surface2:#f5f4f0; --border:#e8e5df; --text:#1a1a1a; --text2:#4a4a4a; --text3:#888880; --accent:#2d5a4a; --accent2:#6366f1; --accent3:#059669; --accent4:#d97706; }
+html.dark { --bg:#0f1117; --surface:#1a1d27; --surface2:#242736; --border:#2e3247; --text:#e2e8f0; --text2:#94a3b8; --text3:#64748b; --accent:#6c8ef5; --accent2:#a78bfa; --accent3:#34d399; --accent4:#f59e0b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"LXGW WenKai","霞鹜文楷","STKaiti","KaiTi","楷体",-apple-system,BlinkMacSystemFont,serif; background:var(--bg); color:var(--text); line-height:1.75; font-size:16px; }
+.container { max-width:960px; margin:0 auto; padding:32px 24px 64px; }
+header { text-align:center; padding:28px 0 20px; border-bottom:1px solid var(--border); margin-bottom:24px; position:relative; }
+h1 { font-size:1.7em; color:var(--accent); margin-bottom:6px; }
+.date { color:var(--text3); font-size:.92em; }
+#theme-toggle { position:absolute; right:0; top:8px; border:1px solid var(--border); background:var(--surface); border-radius:8px; padding:4px 10px; cursor:pointer; font-size:1.05em; color:var(--text); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-bottom:28px; }
+.stat { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 10px; text-align:center; }
+.stat .num { font-size:1.6em; font-weight:700; color:var(--accent); }
+.stat .lbl { font-size:.82em; color:var(--text3); }
+h2 { font-size:1.25em; color:var(--accent); margin:34px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--border); }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:16px; }
+.card h3 { font-size:1.05em; margin-bottom:8px; }
+.meta { font-size:.82em; color:var(--text3); margin-bottom:8px; }
+.badge { display:inline-block; font-size:.78em; border-radius:6px; padding:1px 8px; margin-left:6px; vertical-align:2px; }
+.b-ok { background:rgba(5,150,105,.14); color:var(--accent3); }
+.b-warn { background:rgba(217,119,6,.16); color:var(--accent4); }
+.quote { color:var(--text2); font-size:.95em; margin:6px 0; }
+a { color:var(--accent2); text-decoration:none; word-break:break-all; }
+a:hover { text-decoration:underline; }
+.why { border-left:3px solid var(--accent2); padding:6px 12px; margin-top:10px; background:var(--surface2); border-radius:0 8px 8px 0; font-size:.93em; color:var(--text2); }
+.why::before { content:"🎯 为何相关："; color:var(--accent2); font-weight:600; }
+footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--border); font-size:.82em; color:var(--text3); text-align:center; }
+table.mini { width:100%; border-collapse:collapse; font-size:.88em; margin:8px 0; }
+table.mini th, table.mini td { border:1px solid var(--border); padding:4px 8px; text-align:left; }
+table.mini th { background:var(--surface2); }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <button id="theme-toggle">🌙</button>
+  <h1>📡 Readwise 情报简报</h1>
+  <div class="date">2026-12-07（星期一）· 独立信号 7 条 · 3 篇全文 · 1 条 ⭐×4 · 含周度回顾</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num">7</div><div class="lbl">独立信号</div></div>
+  <div class="stat"><div class="num">3</div><div class="lbl">✅ 回源全文</div></div>
+  <div class="stat"><div class="num">61</div><div class="lbl">管道累计运行</div></div>
+</div>
+
+<h2>⭐×4 今日信号</h2>
+<div class="card">
+  <h3>你的野心才是 Agent 的瓶颈<span class="badge b-ok">✅ 全文已读（23998 字符）</span></h3>
+  <div class="meta">12-02 · Addy Osmani（X 长文，720 万浏览 / 4.7 万收藏）</div>
+  <p class="quote">人们系统性低估 agent 能做的事：10-100 倍的目标常可用现有模型达成——限制你的不只是你自己的估计，还有<b>模型对自身能力的保守自估</b>；你会卡在验证、放行与砍项目上，而不是干活本身。工厂寓言：~1900 年换电机不换厂房，生产力不动；<b>厂房围绕电机重新设计后才兑现</b>——让 agent 加速一个没变过的旧计划就是同坑。「Slop also scales」：瓶颈移到验证，如印刷术之后出现编辑与同行评审。倍率阶梯 2x/5x/10x/100x：多数团队在 2x 却自认 10x，从不建验证体系，于是得出「AI 只产 slop」的错误结论。实操：<b>÷30 练习</b>（工期除以 30，列「必须为真什么」——SSO 的真约束是安全审查与客户协调，不是开发量）；清空已议定 backlog、跑 20 个实验代替开会（Kohavi/Booking 文化）、带死亡日期地「为学习而建」；追踪 <b>revert 率（slop 仪表）</b>、决策延迟、按时砍掉率；维护 <b>IMPOSSIBLE.md</b> 记录 agent 做不到的事，模型每几个月换代就重试。收尾：「Move the machines」——计划是建筑贵的年代定的，<b>先质疑计划，再让 agent 提速</b>。</p>
+  <div class="why">① 本周「验证瓶颈」叙事的第四声部、也是方法侧最完整的一篇：Airbnb 管道（工程解）→ GitClear（质量数据）→ Sonar 调查（产业数据）→ Osmani（<b>给管理者的操作手册</b>）。② ÷30 与 IMPOSSIBLE.md 是本周即可试用的两个抓手——前者逼出真约束清单，后者把「不可能」变成有保鲜期的资产。③ 「在 2x 却自认 10x」与治理 agent ROI 32% vs 19%（12-05）同构：倍率的前提是验证产能，敢建验证才配高倍率。④ 倍率观一句话：倍率是重构计划的副产品，不是对旧计划喊更大的数字——判据：重构过的计划，交付物清单一定变了。<a href="https://x.com/addyosmani/status/2128026328871952420">原文</a></div>
+</div>
+
+<h2>⭐×3 今日信号</h2>
+<div class="card">
+  <h3>攻击者受技术限制，防守者受组织限制<span class="badge b-ok">✅ 全文已读</span></h3>
+  <div class="meta">12-05 · Daniel Miessler</div>
+  <p class="quote">核心不对称：攻击者只面对<b>技术摩擦</b>，防守者面对<b>组织摩擦</b>——给两边同样的 AI 工具不会拉平，因为约束性质不同。比喻：攻击者是海豹六队，防守者是车管所；精英小队拿原始武器也能迅速拿下金库，官僚机构拿着先进 AI 会先花几年讨论部署方案。「技术无用，如果你的组织烂到无法落地」。处方：AI 在安全的真正杠杆不是攻击工具也不是检测，是<b>用 AI 重构组织本身</b>——最大透明度、近实时的组织状态快照（系统/人员/暴露面/配置）、持续更新的目标态、人批 SOP 由 agent 执行（快、一致、可审计）。警告：AI 已放大攻击者数量与能力，进攻型 AI 是红鲱鱼，<b>组织转型才是修复</b>。</p>
+  <div class="why">① 给本周安全线的收束框架：Java4Shell（AI 1 小时挖出 RCE）是「攻击者技术限制崩塌」的实例，而补丁响应慢是「防守者组织限制」的实例——Miessler 把这对实例上升为结构性论断。② 「人批 SOP + agent 执行」与治理 agent ROI 数据、harness 三要素（上下文/工具/护栏）三线合一：安全解与效率解是同一个组织形态。③ 对管理者最刺的一句：「先质疑计划」在安全语境的对应物是「先质疑组织」——AI 化的安全计划若不改流程串行与审批链，就是给车管所发新枪。<a href="https://danielmiessler.com/blog/attackers-tech-limited-defenders-organization-limited">原文</a></div>
+</div>
+<div class="card">
+  <h3>Antigravity 科学文献插件：证据瓶颈的 agent 解<span class="badge b-ok">✅ 全文已读</span></h3>
+  <div class="meta">12-05 · techscoop（DeepMind Antigravity Scientific Literature，12-01 发布）</div>
+  <p class="quote">三件套：Dataset Curator（研究者与 agent 先对齐 schema——「碳测量」要分清土壤碳还是生物量、每棵树还是每公顷；抽取值配源引文与位置）、Citation Checker（区分「DOI 存在」与「引用声明成立」——DOI 真实但声明夸大是常态）、Paper Finder。基准诚实：<b>12 个专家基准 / 1036 篇论文</b>，平均 F1 约 <b>0.65</b>（不是「65% 完美处理」）；可溯源「让错误更容易调查，但不消除错误」；Neon 模型每千篇 $380 vs $1050（<b>便宜 64%，F1 仅低 0.02</b>）；完整溯源仅对 ≤10 文档/100 页任务自动运行；95.1% 精度不能改写成「抓住 95% 的无支撑声明」。采用判据：<b>每条被接受记录的成本</b>、漏检率、可复现性、每专家小时产出多少已验证证据——而非生成量。</p>
+  <div class="why">① 这是「agent 的价值不在生成在验证」在科学场景的落地，与 eval 主线完全同构——「干净报告不是健全性证书」可直接搬进内部 agent 产出的验收原则。② F1 0.65 + 溯源不除错的表述是少见的诚实基准披露，可当内部 eval 报告的措辞范本（对比多数产品页只给胜率）。③ 「每条被接受记录的成本」给了 eval 经济学的度量单位——与 Sonar「到产线耗时/人工时/工具开销」同族，度量的是<b>验收后的产出</b>不是原始吞吐。④ DOI 真实≠声明成立，正是文献核验纪律的自动化方向。<a href="https://techscoop.substack.com/p/googles-antigravity-agents-take-on-ac4">原文</a></div>
+</div>
+
+<h2>📅 周度回顾（11-30 → 12-06）</h2>
+<div class="card">
+  <p class="quote"><b>① 验证瓶颈主线成型（本周最强线）</b>：Airbnb 当日修复管道（12-02，工程解）→ GitClear 重复代码 +81%（12-04，质量数据）→ Sonar 调查 65%/76%/32% vs 19%（12-05，产业数据）→ Osmani 野心论（12-06-07，方法手册）。瓶颈从生成移到验证，四个视角一个结论：谁先建验证产能谁拿高倍率。<b>② 安全线一周三幕</b>：Claude Code 后门（供应链）→ PQC 三幕（CIRG lattice → NSA+8 公司 → Anthropic/OpenAI「一直存在」的经典数学弱点声明，双方自迁 2027H1）→ Java4Shell（AI 挖洞 1h/$200，ARM 免疫）。<b>③ 效率档前沿</b>：Gemini 4 Neon（编码榜#1、比 Carbon 便宜 32%）+ MiniMax M4（2.74T/66B 激活）+ DeepSeek 昇腾生产级开源（HBM 现货是经济性变量）+ Qwen4-35B 16G Mac 本地 22.5 tok/s——前沿竞争的另一半在每 token 成本。<b>④ 黎曼 arc 第三波</b>：The Batch 定调「若确认则是 AI 最大科学突破」，披露 IPO 后发表时点；行数口径冲突（30 万 vs 7.6 万）并记未核实；Clay 仍未关闭。<b>⑤ 圈外工程师位置</b>：Larson 独立复现论 + personal-benchmark + Willison「solved」论——真实约束下度量与公开写作是结构性位置。<b>⑥ 小游戏副业三拼</b>：变现七步 + 工作流 8 步 + 土耳其月流水案例。<br>• 本周生活类阅读以占位合计（不入公开趋势归纳）。</p>
+</div>
+
+<h2>📎 附录</h2>
+<div class="card">
+  <p class="quote">• 🧠 <b>Take Asymmetric Bets</b>（SWLW #732 ⭐×2）：Torenberg 论非对称下注——主题与「为学习而建/死亡日期」实验观互补。• 🧠 <b>Qwen4-35B-A3B 无审查版</b>（@atomic_chat_hq ⭐×2）：16G RAM 本地跑，拒答率 100%→0%、能力保留 99.7%（原文自述）——本地模型可控性线。• 🧠 <b>EP235: Classic RAG, GraphRAG & Agentic RAG</b>（ByteByteGo ⭐×1 参考教程备查）。• <b>Greg Isenberg 推文</b>（⚠️ X 长文登录墙，无 status URL 可代抓）。<br>• 生活类阅读 ×2（私人议题，不入公开简报）。<br>• HN RSS（剔除）。</p>
+</div>
+
+<footer>
+  数据源：Readwise 双源 · 深度纪律 v2 + 隐私纪律 v2 · 04:00 无人值守 · 零重复 · 脱敏门控通过<br>
+  昨日：<a href="readwise-briefing-20261206.html">The Batch / Java4Shell / MiniMax M4</a>
+</footer>
+</div>
+<script>
+const btn = document.getElementById('theme-toggle');
+btn.addEventListener('click', () => {
+  document.documentElement.classList.toggle('dark');
+  btn.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+  localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+});
+if (localStorage.getItem('theme') === 'dark') {
+  document.documentElement.classList.add('dark');
+  btn.textContent = '☀️';
+}
+</script>
+</body>
+</html>
