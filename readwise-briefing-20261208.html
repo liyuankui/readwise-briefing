@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readwise 情报简报 · 2026-12-08</title>
+<style>
+:root { --bg:#faf9f7; --surface:#ffffff; --surface2:#f5f4f0; --border:#e8e5df; --text:#1a1a1a; --text2:#4a4a4a; --text3:#888880; --accent:#2d5a4a; --accent2:#6366f1; --accent3:#059669; --accent4:#d97706; }
+html.dark { --bg:#0f1117; --surface:#1a1d27; --surface2:#242736; --border:#2e3247; --text:#e2e8f0; --text2:#94a3b8; --text3:#64748b; --accent:#6c8ef5; --accent2:#a78bfa; --accent3:#34d399; --accent4:#f59e0b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"LXGW WenKai","霞鹜文楷","STKaiti","KaiTi","楷体",-apple-system,BlinkMacSystemFont,serif; background:var(--bg); color:var(--text); line-height:1.75; font-size:16px; }
+.container { max-width:960px; margin:0 auto; padding:32px 24px 64px; }
+header { text-align:center; padding:28px 0 20px; border-bottom:1px solid var(--border); margin-bottom:24px; position:relative; }
+h1 { font-size:1.7em; color:var(--accent); margin-bottom:6px; }
+.date { color:var(--text3); font-size:.92em; }
+#theme-toggle { position:absolute; right:0; top:8px; border:1px solid var(--border); background:var(--surface); border-radius:8px; padding:4px 10px; cursor:pointer; font-size:1.05em; color:var(--text); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-bottom:28px; }
+.stat { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 10px; text-align:center; }
+.stat .num { font-size:1.6em; font-weight:700; color:var(--accent); }
+.stat .lbl { font-size:.82em; color:var(--text3); }
+h2 { font-size:1.25em; color:var(--accent); margin:34px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--border); }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:16px; }
+.card h3 { font-size:1.05em; margin-bottom:8px; }
+.meta { font-size:.82em; color:var(--text3); margin-bottom:8px; }
+.badge { display:inline-block; font-size:.78em; border-radius:6px; padding:1px 8px; margin-left:6px; vertical-align:2px; }
+.b-ok { background:rgba(5,150,105,.14); color:var(--accent3); }
+.b-warn { background:rgba(217,119,6,.16); color:var(--accent4); }
+.quote { color:var(--text2); font-size:.95em; margin:6px 0; }
+a { color:var(--accent2); text-decoration:none; word-break:break-all; }
+a:hover { text-decoration:underline; }
+.why { border-left:3px solid var(--accent2); padding:6px 12px; margin-top:10px; background:var(--surface2); border-radius:0 8px 8px 0; font-size:.93em; color:var(--text2); }
+.why::before { content:"🎯 为何相关："; color:var(--accent2); font-weight:600; }
+footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--border); font-size:.82em; color:var(--text3); text-align:center; }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <button id="theme-toggle">🌙</button>
+  <h1>📡 Readwise 情报简报</h1>
+  <div class="date">2026-12-08（星期二）· 独立信号 4 条 · 3 篇全文 · 1 条 ⭐×4</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num">4</div><div class="lbl">独立信号</div></div>
+  <div class="stat"><div class="num">3</div><div class="lbl">✅ 回源全文</div></div>
+  <div class="stat"><div class="num">62</div><div class="lbl">管道累计运行</div></div>
+</div>
+
+<h2>⭐×4 今日信号</h2>
+<div class="card">
+  <h3>朝鲜假面试 → 63 亿美元 Binance 劫案：完整攻击链<span class="badge b-ok">✅ 全文已读</span></h3>
+  <div class="meta">11-03 · The Register（FBI 归因 TraderTraitor/Lazarus，12-06 入库）</div>
+  <p class="quote">五个月四阶段：<b>① 6 月·供应链</b>——一名工程师装了恶意 Homebrew 包，虽被检测处置，但暴露了钱包基础设施团队的岗位信息。<b>② 9 月·假招聘</b>——真招聘平台上「项目总监」联系另一位工程师；一轮视频面（假 HR 用带照片的社媒账号建立信任），二轮「CEO」面后发「作业」——带毒代码仓库，在 setup 时于工作机上执行。<b>③ 恶意件</b>——替换 /opt/homebrew 下合法 pyenv 组件、建符号链接、拉起 zsh、建立 C2；<b>端点检测全部漏过</b>。<b>④ 10-20→29·横移与收割</b>——借受控机器与<b>内部 AI 工具</b>触达持有容器部署 token 的钱包 DevOps 工程师机器；10-29 经工程师 C 的机器与窃取凭据部署恶意容器，触发窃币脚本——<b>63 亿美元</b>，史上最大。响应：重建钱包系统与 AI 工具、全换设备、吊销凭据、外聘审查、链上追踪冻结。</p>
+  <div class="why">① 本案把上周安全线的三个论断全部实例化：供应链（Claude Code 后门同族——「你装的包是谁的字节」）、假招聘社工（人是最软的入口——真平台+社媒照片的信任构建远超普通钓鱼）、<b>组织限制的防守</b>（Miessler 论断的完美标本：内部 AI 工具成横移枢纽、部署 token 躺在工作站、端点工具漏检——每环都是组织/流程问题而非技术缺位）。② 对内部的映射自查清单：部署凭据是否离开密管、内部 AI 工具的权限边界、开发者机上跑未审查代码的路径（repo「作业」、包管理器）。③ 「先小事件暴露组织结构，再精准社工」的侦察-打击两段式值得写进安全培训案例。<a href="https://www.theregister.com/security/2026/11/03/north-korean-fake-job-interview-led-to-63b-binance-heist/5307398">原文</a></div>
+</div>
+
+<h2>⭐×3 今日信号</h2>
+<div class="card">
+  <h3>Dan Koe：一天修好你的整个人生（3.26 亿浏览）<span class="badge b-ok">✅ 全文已读（32552 字符）</span></h3>
+  <div class="meta">01-12 · Dan Koe（X 长文，status URL 代抓路径第三次成功）</div>
+  <p class="quote">骨架：身份先行（你不是没到想去的地方，是还没成为「会过那种生活的人」）→ Adler 目的论（拖延/死守都在服务隐性目标，<b>真改变=换目标</b>）→ Maltz 身份防御（对新身份的抗拒是战或逃）→ 心智九阶段（Maslow/Spiral Dynamics/Human 3.0 揉合）→ 智能即控制论（目标→行动→感知→比较→迭代，引 Naval）。<b>一日协议</b>（实操核）：晨间三件套——忍受着的不满清单、<b>反愿景</b>（想象 5-10 年不变的生活）、最小可行愿景；白天定时闹钟问「我此刻在用什么回避什么」；晚间合成愿景+年/月/日三层透镜。游戏化：反愿景=赌注、愿景=胜利条件、月项目=Boss 战、约束=规则，引 Csikszentmihalyi 心流。</p>
+  <div class="why">① 作为创作者经济样本比作为自助更值得关注：X 文章变现制度下「标题承诺全部解决+协议化步骤+游戏化隐喻」配方的极限案例（3.26 亿浏览/120 万转发）。② 可单独拆出的两个杠杆：<b>反愿景</b>（负向想象，Stoic premedatio malorum 的现代亲缘，有实证亲戚）与<b>定时回避审问</b>——不依赖九阶段框架即可用；与 Osmani 的 IMPOSSIBLE.md/÷30 同一家族：写下来+逼问。③ weakest 环节仍是九阶段/三层人叙事（描述性强机制性弱）——采信协议不采信类型学。<a href="https://x.com/thedankoe/status/2010751592346030461">原文</a></div>
+</div>
+<div class="card">
+  <h3>科技业增长最快的角色：Forward Deployed Engineer<span class="badge b-warn">⚠️ Partial · 付费墙外元数据</span></h3>
+  <div class="meta">12-06 · Lenny's Newsletter × Jack Gaul（Serval，AI 原生 ServiceNow 对手，估值 $3B+）</div>
+  <p class="quote">FDE 岗位招聘数一年 <b>+400%</b>（文内自述）。嘉宾公司 Serval <b>从未招过产品经理</b>——FDE 在部分公司正在替代 PM 职能：工程师直接驻场客户部署与定制（概念源自 Palantir）。三个核心技能、如何说 no、为何替代 PM——细节在付费墙内。对 PM 的职业建议：「转向部署可能是当下 PM 的最佳职业动作」。</p>
+  <div class="why">① 价值重估主线的职业侧新数据点：「Coding is solved」之后什么角色在涨——FDE（客户侧工程+判断力）与 Willison「marketing co-founder」、Larson「独立复现」拼成同一答案：离客户与真实约束越近越安全。② 「AI 原生公司不设 PM」的组织实验与本周 harness/governance 讨论同构——AI 把内部协调成本打下来后，组织形状在变。③ 付费墙外仅元数据，采信方向不采信细节；讲师团职业叙事素材又添一员。<a href="https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role">原文</a></div>
+</div>
+
+<h2>📎 附录</h2>
+<div class="card">
+  <p class="quote">• 🧠 <b>Brain Food: What Warren and Charlie Taught Me</b>（fs.blog 12-06 ⭐×2 选读）：Munger/Buffett 心智模型周报——投资与决策经典线，选读。<br>• HN RSS（剔除）。本日无私档条目。</p>
+</div>
+
+<footer>
+  数据源：Readwise 双源 · 深度纪律 v2 + 隐私纪律 v2 · 04:00 无人值守 · 零重复 · 脱敏门控通过<br>
+  昨日：<a href="readwise-briefing-20261207.html">Osmani 野心 / Miessler 不对称 + 周度回顾</a>
+</footer>
+</div>
+<script>
+const btn = document.getElementById('theme-toggle');
+btn.addEventListener('click', () => {
+  document.documentElement.classList.toggle('dark');
+  btn.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+  localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+});
+if (localStorage.getItem('theme') === 'dark') {
+  document.documentElement.classList.add('dark');
+  btn.textContent = '☀️';
+}
+</script>
+</body>
+</html>
