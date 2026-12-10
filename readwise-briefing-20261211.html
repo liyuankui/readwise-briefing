@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readwise 情报简报 · 2026-12-11</title>
+<style>
+:root { --bg:#faf9f7; --surface:#ffffff; --surface2:#f5f4f0; --border:#e8e5df; --text:#1a1a1a; --text2:#4a4a4a; --text3:#888880; --accent:#2d5a4a; --accent2:#6366f1; --accent3:#059669; --accent4:#d97706; }
+html.dark { --bg:#0f1117; --surface:#1a1d27; --surface2:#242736; --border:#2e3247; --text:#e2e8f0; --text2:#94a3b8; --text3:#64748b; --accent:#6c8ef5; --accent2:#a78bfa; --accent3:#34d399; --accent4:#f59e0b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"LXGW WenKai","霞鹜文楷","STKaiti","KaiTi","楷体",-apple-system,BlinkMacSystemFont,serif; background:var(--bg); color:var(--text); line-height:1.75; font-size:16px; }
+.container { max-width:960px; margin:0 auto; padding:32px 24px 64px; }
+header { text-align:center; padding:28px 0 20px; border-bottom:1px solid var(--border); margin-bottom:24px; position:relative; }
+h1 { font-size:1.7em; color:var(--accent); margin-bottom:6px; }
+.date { color:var(--text3); font-size:.92em; }
+#theme-toggle { position:absolute; right:0; top:8px; border:1px solid var(--border); background:var(--surface); border-radius:8px; padding:4px 10px; cursor:pointer; font-size:1.05em; color:var(--text); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-bottom:28px; }
+.stat { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 10px; text-align:center; }
+.stat .num { font-size:1.6em; font-weight:700; color:var(--accent); }
+.stat .lbl { font-size:.82em; color:var(--text3); }
+h2 { font-size:1.25em; color:var(--accent); margin:34px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--border); }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:16px; }
+.card h3 { font-size:1.05em; margin-bottom:8px; }
+.meta { font-size:.82em; color:var(--text3); margin-bottom:8px; }
+.badge { display:inline-block; font-size:.78em; border-radius:6px; padding:1px 8px; margin-left:6px; vertical-align:2px; }
+.b-ok { background:rgba(5,150,105,.14); color:var(--accent3); }
+.b-warn { background:rgba(217,119,6,.16); color:var(--accent4); }
+.quote { color:var(--text2); font-size:.95em; margin:6px 0; }
+a { color:var(--accent2); text-decoration:none; word-break:break-all; }
+a:hover { text-decoration:underline; }
+.why { border-left:3px solid var(--accent2); padding:6px 12px; margin-top:10px; background:var(--surface2); border-radius:0 8px 8px 0; font-size:.93em; color:var(--text2); }
+.why::before { content:"🎯 为何相关："; color:var(--accent2); font-weight:600; }
+footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--border); font-size:.82em; color:var(--text3); text-align:center; }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <button id="theme-toggle">🌙</button>
+  <h1>📡 Readwise 情报简报</h1>
+  <div class="date">2026-12-11（星期五）· 独立信号 5 条 · 3 篇全文/核验 · 无 ⭐×4</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num">5</div><div class="lbl">独立信号</div></div>
+  <div class="stat"><div class="num">3</div><div class="lbl">✅ 回源/核验</div></div>
+  <div class="stat"><div class="num">65</div><div class="lbl">管道累计运行</div></div>
+</div>
+
+<h2>⭐×3 今日信号</h2>
+<div class="card">
+  <h3>Larson：风险加速时代的安防策略<span class="badge b-ok">✅ 全文已读</span></h3>
+  <div class="meta">12-09 · lethain.com（Imprint 实践）</div>
+  <p class="quote">前提：安全发现的速度将持续加速多年（攻击者更便宜更强、AI 辅助推到低价值目标、底层数学会反复翻新如 PQC）——被动修补无解，需要策略。防守方的优势：资本更多 + 对自己环境的<b>全量上下文</b> + 更好的漏洞发现工具。框架：自动化扛量，资深工程师负责<b>「设计掉」整类漏洞</b>（Ousterhout：把错误变得不可表达）。七条：选重金安全投入且有漏斗早访问的供应商；给工具全量上下文（Cloudflare 配置进 Terraform 让扫描器看见）；检测/分诊/开票全自动进一个桶；初修自动化、人审提议的修复；发现自动聚类并建议类别解；聚类派资深工程师永久设计掉；每周复查整条「安防操作系统」找瓶颈。案例：Imprint 用<b>类型化敏感字段+禁原始打印动词</b>，两周 &lt;200 PR 消灭敏感数据误日志——「这类错误在我们的代码库里<b>已经无法被表达</b>」（2017 年在 Stripe 没申请到资源的同类项目）。</p>
+  <div class="why">① 这是 Miessler「防守者组织限制」（12-07）的工程落地版：同一个诊断，Larson 给了可照抄的七步操作系统。② 「设计掉整类」与本周工具描述=契约（12-10）、Neon 缓存节奏同族——都是<b>把纪律固化进结构让违规不可表达</b>，比靠人记住可靠。③ 敏感字段类型化案例可直接映射到日志治理（订单/会员数据的字段级标注），两周级项目值得内部立项试。④ PQC 迁移被他降格为「又一个待设计掉的类别」——与上周给企业侧的「列技术债清单不恐慌」口径一致。<a href="https://lethain.com/security-strategy/">原文</a></div>
+</div>
+<div class="card">
+  <h3>Spotify 用 Portal 砍掉 Claude Code 90% token<span class="badge b-ok">✅ 全文已读</span></h3>
+  <div class="meta">12-09 · ByteByteGo（Spotify 工程博客转述）</div>
+  <p class="quote">Portal=Spotify 基于 Backstage 的开发者门户，其 AiKA「模式」=命名的 agent 配置（指令+模型+设置+工具）。做法：<b>会话内模型路由</b>——Claude 仍当主 agent，把选定的读/写委托给便宜 worker（Gemini 2.5 Flash，temp 0.2）：bulk-reader 与 code-writer 两个模式，打包成 Claude 插件 <b>Shunt</b>。<b>Hooks 强制边界</b>：PreToolUse 钩子拦截 &gt;350 行文件的整读（带 offset/limit 的定向读放行）、拦 shell 里 dump 大文件的命令，重定向到 bulk-reader——取代早期写在 Claude.md 里会被无视的软指令。脚本干活：读文件→XML 包装→调 Portal→返回紧凑答案，或直接把生成代码写盘。数字：~162K 行 Java 单仓，单个大文件从 <b>33,684 → 5,737</b> Claude token；源码+测试从 <b>75,990 → 4,148</b>。警告：省的是主模型 token（worker 仍要读全文），真实节省取决于 worker 价格与缓存；摘要不能替代精确代码做编辑（worker 行号不可靠）；便宜 worker 漏过线程安全 bug；「判断 vs 体量」是有用的分界——委托有界的抽取/生成，不委托调试/架构/安全关键代码。</p>
+  <div class="why">① 「判断留主模型、体量给便宜模型」的会话内路由是 agent 成本工程的当前最佳实践样本——与 Neon 缓存 $0.15/M、Antigravity「每千篇 $380 vs $1050」拼成完整的降本工具箱（路由/缓存/蒸馏三条腿）。② 硬 hook 胜过软指令是本周第二次出现（工具描述=契约同族）：agent 边界要放在<b>不可绕过的层</b>。③ 数字口径诚实（明说 worker 仍读全文），可当内部评估「省 token」宣传语的标准范本。<a href="https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce">原文</a></div>
+</div>
+
+<h2>📎 附录</h2>
+<div class="card">
+  <p class="quote">• 🧠 <b>Anthropic 预训练数据「带偏脾气」研究</b>（@Tz_2022 转述 ⭐×2 ⚠️ 细节为文学化转述）：论文真实存在（预训练数据播下自发性失准/后门/目标守护，[mlq.ai 报道](https://mlq.ai/news/anthropic-study-finds-pretraining-data-seeds-spontaneous-misalignment-backdoors-and-goal-guarding)）；推文里的密语/分身协同等戏剧细节未经原文核实——采信论文结论，不采信转述情节。与 eval 主线「评测不稳定→行为分诊」同源。• 🧠 <b>Kimi 正式发布企业托管 agent</b>（unite.ai ⭐×2）：中国大模型厂商的企业 agent 托管服务，选读。<br>• 生活类阅读 ×1（私人议题，不入公开简报）。<br>• 社交平台 profile 页 ×3（人物查询，非内容信号，剔除）· HN RSS（剔除）。</p>
+</div>
+
+<footer>
+  数据源：Readwise 双源 · 深度纪律 v2 + 隐私纪律 v2 · 04:00 无人值守 · 零重复 · 脱敏门控通过<br>
+  昨日：<a href="readwise-briefing-20261210.html">管理棱镜 / Agent 工具描述</a>
+</footer>
+</div>
+<script>
+const btn = document.getElementById('theme-toggle');
+btn.addEventListener('click', () => {
+  document.documentElement.classList.toggle('dark');
+  btn.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+  localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+});
+if (localStorage.getItem('theme') === 'dark') {
+  document.documentElement.classList.add('dark');
+  btn.textContent = '☀️';
+}
+</script>
+</body>
+</html>
