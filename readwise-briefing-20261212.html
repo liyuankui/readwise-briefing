@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readwise 情报简报 · 2026-12-12</title>
+<style>
+:root { --bg:#faf9f7; --surface:#ffffff; --surface2:#f5f4f0; --border:#e8e5df; --text:#1a1a1a; --text2:#4a4a4a; --text3:#888880; --accent:#2d5a4a; --accent2:#6366f1; --accent3:#059669; --accent4:#d97706; }
+html.dark { --bg:#0f1117; --surface:#1a1d27; --surface2:#242736; --border:#2e3247; --text:#e2e8f0; --text2:#94a3b8; --text3:#64748b; --accent:#6c8ef5; --accent2:#a78bfa; --accent3:#34d399; --accent4:#f59e0b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"LXGW WenKai","霞鹜文楷","STKaiti","KaiTi","楷体",-apple-system,BlinkMacSystemFont,serif; background:var(--bg); color:var(--text); line-height:1.75; font-size:16px; }
+.container { max-width:960px; margin:0 auto; padding:32px 24px 64px; }
+header { text-align:center; padding:28px 0 20px; border-bottom:1px solid var(--border); margin-bottom:24px; position:relative; }
+h1 { font-size:1.7em; color:var(--accent); margin-bottom:6px; }
+.date { color:var(--text3); font-size:.92em; }
+#theme-toggle { position:absolute; right:0; top:8px; border:1px solid var(--border); background:var(--surface); border-radius:8px; padding:4px 10px; cursor:pointer; font-size:1.05em; color:var(--text); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-bottom:28px; }
+.stat { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 10px; text-align:center; }
+.stat .num { font-size:1.6em; font-weight:700; color:var(--accent); }
+.stat .lbl { font-size:.82em; color:var(--text3); }
+h2 { font-size:1.25em; color:var(--accent); margin:34px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--border); }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:16px; }
+.card h3 { font-size:1.05em; margin-bottom:8px; }
+.meta { font-size:.82em; color:var(--text3); margin-bottom:8px; }
+.badge { display:inline-block; font-size:.78em; border-radius:6px; padding:1px 8px; margin-left:6px; vertical-align:2px; }
+.b-ok { background:rgba(5,150,105,.14); color:var(--accent3); }
+.quote { color:var(--text2); font-size:.95em; margin:6px 0; }
+a { color:var(--accent2); text-decoration:none; word-break:break-all; }
+a:hover { text-decoration:underline; }
+.why { border-left:3px solid var(--accent2); padding:6px 12px; margin-top:10px; background:var(--surface2); border-radius:0 8px 8px 0; font-size:.93em; color:var(--text2); }
+.why::before { content:"🎯 为何相关："; color:var(--accent2); font-weight:600; }
+footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--border); font-size:.82em; color:var(--text3); text-align:center; }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <button id="theme-toggle">🌙</button>
+  <h1>📡 Readwise 情报简报</h1>
+  <div class="date">2026-12-12（星期六）· 低量日 · 独立信号 3 条 · 1 篇全文 · 无 ⭐×4</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num">3</div><div class="lbl">独立信号</div></div>
+  <div class="stat"><div class="num">1</div><div class="lbl">✅ 回源全文</div></div>
+  <div class="stat"><div class="num">66</div><div class="lbl">管道累计运行</div></div>
+</div>
+
+<h2>⭐×3 今日信号</h2>
+<div class="card">
+  <h3>MCP 还是 Python 函数？选型框架<span class="badge b-ok">✅ 全文已读</span></h3>
+  <div class="meta">12-10 · techscoop</div>
+  <p class="quote">核心判断：谁要调用你的能力、多独立。Python 函数实现行为；MCP 提供标准接口让兼容的 AI 应用<b>发现</b>并使用。**直连函数适用**：单一应用拥有 agent/集成/发布全链路、无外部消费者、想独立测试和自由改内部接口——「一个应用拥有的 20 个工具，直接注册就好」。**MCP 适用**：多团队维护的多个 AI host 需要同一能力；兼容性成为「产品的一部分」（对外发布受维护的 tools/list、tools/call、schema）。代价：多一个要配置/测试/运维的组件（stdio 子进程 vs Streamable HTTP 远端）；延迟（进程内→IPC→网络跳变，后端慢时可忽略、短调用串行时显著）；重命名/schema 变更影响外部调用方；<b>MCP 不替你配权限</b>——按调用方的访问控制必须代码实现。原则：MCP 与 REST/共享包并列而非替代；业务逻辑放可复用核心，直连与 MCP 是两个适配器；stdio 下 stdout 被协议占用（日志走 stderr）；有状态工具显式设计重试（幂等/状态查询——超时≠失败）。推荐路径：独立实现并测试 → 直连工具 → 等真的出现第二种接入需求 → 在共享实现外包 MCP。</p>
+  <div class="why">① 这是内部 agent 基建最常踩的选型题的干净答案——「先函数后 MCP、按消费者驱动」与 evolvable architecture 同构：接口只在第二个消费者出现时才值得标准化。② 「MCP 不配权限、代码兜底」与本周工具描述=契约、hooks 强边界同族——agent 安全的三件套凑齐：<b>描述管选择、hook 管边界、代码管权限</b>。③ 幂等/超时≠失败的提醒与双退款反例（12-05）第三次呼应——agent 时代错误语义设计是普适课题。④ stderr/stdio 陷阱是实作级硬知识，入实施清单。<a href="https://techscoop.substack.com/p/mcp-or-a-python-function-how-to-choose">原文</a></div>
+</div>
+
+<h2>📎 附录</h2>
+<div class="card">
+  <p class="quote">• 🧠 <b>16 AI Engineering Concepts</b>（systemdesign.one ⭐×2 参考教程）：evals/rag/agent/memory 等概念地图备查。• 🧠 <b>The Full Spectrum of Data Consistency Models</b>（ByteByteGo ⭐×2）：一致性模型谱系（强/最终/因果……）——订单与库存域的复习教材。<br>• 本日无私档条目。<br>• HN RSS（剔除）。</p>
+</div>
+
+<footer>
+  数据源：Readwise 双源 · 深度纪律 v2 + 隐私纪律 v2 · 04:00 无人值守 · 零重复 · 脱敏门控通过<br>
+  昨日：<a href="readwise-briefing-20261211.html">Larson 安防 / Spotify Portal</a>
+</footer>
+</div>
+<script>
+const btn = document.getElementById('theme-toggle');
+btn.addEventListener('click', () => {
+  document.documentElement.classList.toggle('dark');
+  btn.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+  localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+});
+if (localStorage.getItem('theme') === 'dark') {
+  document.documentElement.classList.add('dark');
+  btn.textContent = '☀️';
+}
+</script>
+</body>
+</html>
