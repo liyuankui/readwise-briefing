@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readwise 情报简报 · 2026-12-13</title>
+<style>
+:root { --bg:#faf9f7; --surface:#ffffff; --surface2:#f5f4f0; --border:#e8e5df; --text:#1a1a1a; --text2:#4a4a4a; --text3:#888880; --accent:#2d5a4a; --accent2:#6366f1; --accent3:#059669; --accent4:#d97706; }
+html.dark { --bg:#0f1117; --surface:#1a1d27; --surface2:#242736; --border:#2e3247; --text:#e2e8f0; --text2:#94a3b8; --text3:#64748b; --accent:#6c8ef5; --accent2:#a78bfa; --accent3:#34d399; --accent4:#f59e0b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:"LXGW WenKai","霞鹜文楷","STKaiti","KaiTi","楷体",-apple-system,BlinkMacSystemFont,serif; background:var(--bg); color:var(--text); line-height:1.75; font-size:16px; }
+.container { max-width:960px; margin:0 auto; padding:32px 24px 64px; }
+header { text-align:center; padding:28px 0 20px; border-bottom:1px solid var(--border); margin-bottom:24px; position:relative; }
+h1 { font-size:1.7em; color:var(--accent); margin-bottom:6px; }
+.date { color:var(--text3); font-size:.92em; }
+#theme-toggle { position:absolute; right:0; top:8px; border:1px solid var(--border); background:var(--surface); border-radius:8px; padding:4px 10px; cursor:pointer; font-size:1.05em; color:var(--text); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin-bottom:28px; }
+.stat { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:14px 10px; text-align:center; }
+.stat .num { font-size:1.6em; font-weight:700; color:var(--accent); }
+.stat .lbl { font-size:.82em; color:var(--text3); }
+h2 { font-size:1.25em; color:var(--accent); margin:34px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--border); }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:16px; }
+.card h3 { font-size:1.05em; margin-bottom:8px; }
+.meta { font-size:.82em; color:var(--text3); margin-bottom:8px; }
+.badge { display:inline-block; font-size:.78em; border-radius:6px; padding:1px 8px; margin-left:6px; vertical-align:2px; }
+.b-ok { background:rgba(5,150,105,.14); color:var(--accent3); }
+.b-warn { background:rgba(217,119,6,.16); color:var(--accent4); }
+.quote { color:var(--text2); font-size:.95em; margin:6px 0; }
+a { color:var(--accent2); text-decoration:none; word-break:break-all; }
+a:hover { text-decoration:underline; }
+.why { border-left:3px solid var(--accent2); padding:6px 12px; margin-top:10px; background:var(--surface2); border-radius:0 8px 8px 0; font-size:.93em; color:var(--text2); }
+.why::before { content:"🎯 为何相关："; color:var(--accent2); font-weight:600; }
+footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--border); font-size:.82em; color:var(--text3); text-align:center; }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <button id="theme-toggle">🌙</button>
+  <h1>📡 Readwise 情报简报</h1>
+  <div class="date">2026-12-13（星期日）· 独立信号 3 条 · 2 篇全文 · 1 条 ⭐×4</div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num">3</div><div class="lbl">独立信号</div></div>
+  <div class="stat"><div class="num">2</div><div class="lbl">✅ 回源全文</div></div>
+  <div class="stat"><div class="num">67</div><div class="lbl">管道累计运行</div></div>
+</div>
+
+<h2>⭐×4 今日信号</h2>
+<div class="card">
+  <h3>Tests as Data：把测试从代码变成数据<span class="badge b-ok">✅ 全文已读</span></h3>
+  <div class="meta">11 月 · martinfowler.com（Matteo Vaccari，Thoughtworks）</div>
+  <p class="quote">三个连锁论断：① AI 写代码时，<b>开发者成为它的客户</b>；② <b>客户测试</b>（而非单元测试）成为人与 AI 之间的关键契约；③ 把契约表达为<b>数据</b>（文本文件/表格/DSL）而非测试代码——更容易读、review，且<b>能防住 coding agent 的意外篡改</b>。目标：测试要「预测生产成功」、抗重构、易读。实践：客户测试用客户语言、黑盒、不碰实现细节；标量输入输出用<b>表格测试</b>（CSV/YAML，覆盖缺口一眼可见）；复杂场景用<b>结构化 DSL</b>（GIVEN/WHEN/THEN + 可打印可 diff 的 UI/状态投影）；printer/parser 把 HTML 与状态投影成可读文本；多数测试绕过 UI 走服务层，外部服务用 AI 生成的本地模拟器（Digital Twins）替代；<b>测试数据文件设只读或 CI 校验</b>。历史障碍是定制测试 DSL/runner 太贵——<b>AI 让它们变便宜了</b>；引 Ördög 的 Approved Scenarios：外部 DSL 强制断言语法，<b>agent 无法悄悄弱化测试</b>。有效性用变异测试/oracle/属性测试验证。定位：大步幅的 test-first。</p>
+  <div class="why">① 验证瓶颈主线（12-02 Airbnb → 12-05 Sonar → 12-06 Osmani → 12-10 工具描述）的<b>测试侧集大成</b>：把「人管规格、AI 管实现」的分工落到文件格式层——规格是不可变数据，代码是可再生产物。② 「测试即契约、数据形态防篡改」与 Larson「错误不可表达」、工具描述=契约、hooks 硬边界同族——本周反复出现的同一个不变量：<b>把人的控制点放进 agent 改不动的层</b>。③ 「AI 让定制 DSL 变便宜」翻转了历史成本结构——以前 DSL 是奢侈品，现在是防线，这解释了为什么这套老思想（表格测试/DSL）此刻复活。④ 内部落地最近的一格：新服务的验收测试先用 YAML 表格写，runner 让 agent 生成。<a href="https://martinfowler.com/articles/tests-as-data.html">原文</a></div>
+</div>
+
+<h2>⭐×3 今日信号</h2>
+<div class="card">
+  <h3>Levin：智能不是被创造，而是被发现？<span class="badge b-warn">⚠️ 假说+实验转述，论文链接 404</span></h3>
+  <div class="meta">12-12 · @fishjar 推文（转述塔夫茨大学合成生物学家 Michael Levin）</div>
+  <p class="quote">两个实验：① 普通人类气管细胞培养成微型生物机器人 <b>Anthrobots</b>——不改 DNA，细胞自行组织、自主游动、甚至促进受损神经修复；② 干预生物电信号让涡虫长出两个头，部分涡虫再次切断后<b>依旧长出两个头</b>——基因未变，身体的「建造规则」变了。由此提出<b>柏拉图空间假说</b>：某些复杂行为模式可能早已存在于一个非物理的抽象空间，生命的肉体与 AI 的神经网络只是让模式显现的载体。Levin 自述这是他几十年遭遇反对声浪最大的假说。留下的问题：训练大模型时，我们是在创造智能，还是在<b>发现本就存在的数学结构</b>？</p>
+  <div class="why">① 两个实验均有公开发表的文献基础（Anthrobots 与涡虫生物电记忆是 Levin 实验室的真实工作），但「柏拉图空间」是其哲学延伸，远未证实——采信实验、把假说当思辨。② 「训练=发现还是创造」与黎曼 arc（数学实在性）、预训练失准研究（12-11）构成一个 triangulation：LLM 行为的来源（数据/结构/先在）是当前最深的三方辩论。③ 与「小模型胜大模型」「效率档前沿」互补的另一极——能力观从工程参数转向数学结构。<a href="https://twitter.com/fishjar/status/2131418902865625394">推文</a>（论文 t.co 链接 404，未核）</div>
+</div>
+
+<h2>📎 附录</h2>
+<div class="card">
+  <p class="quote">• 🧠 <b>DDD Demystified</b>（ByteByteGo ⭐×2 参考教程）：领域驱动设计解谜——限界上下文/聚合/事件风暴，备查。<br>• 本日无私档条目。<br>• HN RSS（剔除）。</p>
+</div>
+
+<footer>
+  数据源：Readwise 双源 · 深度纪律 v2 + 隐私纪律 v2 · 04:00 无人值守 · 零重复 · 脱敏门控通过<br>
+  昨日：<a href="readwise-briefing-20261212.html">MCP 选型框架（低量日）</a>
+</footer>
+</div>
+<script>
+const btn = document.getElementById('theme-toggle');
+btn.addEventListener('click', () => {
+  document.documentElement.classList.toggle('dark');
+  btn.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+  localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+});
+if (localStorage.getItem('theme') === 'dark') {
+  document.documentElement.classList.add('dark');
+  btn.textContent = '☀️';
+}
+</script>
+</body>
+</html>
